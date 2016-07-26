@@ -3,6 +3,7 @@
 * [Clase 1](https://github.com/juanibarral/unbosque_fund_N/blob/master/Presentaciones/Presentacion_Fundamentos_2016_001_N.pptx)
 * [Clase 2](https://github.com/juanibarral/unbosque_fund_N/blob/master/Presentaciones/Presentacion_Fundamentos_2016_002_N.pptx)
 * [Clase 3](https://github.com/juanibarral/unbosque_fund_N/blob/master/Presentaciones/Presentacion_Fundamentos_2016_003_N.pptx)
+* [Clase 4](https://github.com/juanibarral/unbosque_fund_N/blob/master/Presentaciones/Presentacion_Fundamentos_2016_004_N.pptx)
 
 ## Tutoriales
 ### Configurar el path para Java
